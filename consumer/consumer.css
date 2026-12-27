@@ -1,0 +1,6 @@
+/* Readable, long-form case studies in the existing portfolio design. */
+.case-body p + p { margin-top: 1.2rem; }
+.case-body { grid-template-columns: minmax(260px, .85fr) minmax(0, 1.2fr); gap: clamp(32px, 5vw, 64px); }
+.tag-row span, .metric-grid span, .case-body h3, .principle-grid h3, blockquote cite { font-size: .875rem; }
+@media (max-width: 980px) { .case-body { grid-template-columns: 1fr; } }
+@media (max-width: 600px) { .case-title-block h2 { overflow-wrap: anywhere; } }
